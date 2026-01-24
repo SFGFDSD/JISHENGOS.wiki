@@ -1,1 +1,2 @@
-Welcome to the JISHENGOS wiki!
+* [[种子与见证者]]
+* [[光标的独白]]
